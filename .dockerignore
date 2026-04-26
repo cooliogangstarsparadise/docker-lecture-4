@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+.DS_Store
+README.md
+bin/
+dist/
+*.exe
+*.out
+*.test
+coverage.out
+docker-lecture-4
+registry-demo
+.idea/
+.vscode/

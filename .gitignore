@@ -1,0 +1,15 @@
+bin/
+dist/
+*.exe
+*.out
+*.test
+coverage.out
+
+# Go build artifacts
+docker-lecture-4
+registry-demo
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/

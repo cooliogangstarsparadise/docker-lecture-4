@@ -1,0 +1,21 @@
+services:
+  registry:
+    image: registry:2
+    container_name: local-registry
+    ports:
+      - "5001:5000"
+    environment:
+      REGISTRY_STORAGE_DELETE_ENABLED: "true"
+    volumes:
+      - registry-data:/var/lib/registry
+
+  app-from-registry:
+    image: localhost:5001/registry-demo:1.0.0
+    container_name: registry-demo-app
+    depends_on:
+      - registry
+    ports:
+      - "8080:8080"
+
+volumes:
+  registry-data:
